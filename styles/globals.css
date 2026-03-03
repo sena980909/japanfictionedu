@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #fef9f0;
+  --bg-card: #fffcf7;
+  --text-primary: #2d1b0e;
+  --text-secondary: #5c3d2e;
+  --accent-pink: #e8455e;
+  --accent-light: #ffb7c5;
+  --border-color: #f5d0a9;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif;
+  min-height: 100vh;
+  line-height: 1.8;
+}
+
+/* Japanese text styling */
+.jp-text {
+  font-family: 'Noto Serif JP', 'Yu Mincho', 'Hiragino Mincho ProN', Georgia, serif;
+  line-height: 2.2;
+  letter-spacing: 0.05em;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fef0e0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ffb7c5;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e8455e;
+}
+
+/* Page transition */
+.page-content {
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Petal animation */
+.petal {
+  position: fixed;
+  pointer-events: none;
+  z-index: 0;
+  will-change: transform;
+}
+
+/* Text selection */
+::selection {
+  background-color: #ffb7c5;
+  color: #2d1b0e;
+}
