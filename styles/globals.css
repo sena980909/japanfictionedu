@@ -80,3 +80,12 @@ body {
   background-color: #ffb7c5;
   color: #2d1b0e;
 }
+
+/* Hide scrollbar for dot navigation on mobile (keep functionality) */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
